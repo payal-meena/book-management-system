@@ -44,8 +44,8 @@ Follow these simple steps to get the project running locally on your machine.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/payal-meena/book-management-system.git
+cd book-management-system
 ```
 
 ---
@@ -111,10 +111,10 @@ This application is fully responsive, including API integrations, and has been s
 
 ### 🔗 GitHub Repository
 ```bash
-https://github.com/YOUR_USERNAME/YOUR_REPO_NAME
+https://github.com/payal-meena/book-management-system
 ```
 
 ### 🚀 Live Deployed URL
 ```bash
-https://your-project.vercel.app
+https://book-management-system-hazel.vercel.app/
 ```
